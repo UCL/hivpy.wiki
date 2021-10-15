@@ -3,12 +3,14 @@
 ## Big picture of work
 - Model extensions (see below)
 - Retrieval of outputs (from single run)
+    - Including costs/finances
 - Orchestrating multiple runs
     - Starting simulations
         - Setting up params
     - Sharing information? (e.g. first few years)
     - Combination of results
     - Specifying this workflow in text/code
+- Allow "options" code
 - Reporting
     - Auto-generation of reports
 - Documentation
@@ -21,10 +23,12 @@
 ### Modelling
 - Sexual behaviour (newp, ep)
 - Transmission
-- Sex worker
+- Sex workers
 - Treatment regimes (availability and adherence)
 - Testing regimes
 - Infection progression and effects
-- Finances
+
+
 
 ## Points to start from
+
